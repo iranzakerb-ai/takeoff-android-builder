@@ -18,6 +18,10 @@ Current owner-locked target: VPS-based Production with independent PostgreSQL. L
 
 Apify is completely prohibited across all TAKEOFF repositories and Android workflows. Never install, import, call, configure, test against, or use Apify as an optional fallback or data provider. Never add Apify tokens, Actor IDs or secrets to Android, Engine, CI/CD or deployment configuration. Do not substitute another paid scraper without explicit owner approval. Follow the canonical Engine `docs/APIFY_PROHIBITION.md` and `AGENT_LOCKS.md`; any active dependency is a P0 release blocker.
 
+## Phone OTP only / no guest authentication — OWNER-LOCKED
+
+Follow the canonical Engine `AGENT_LOCKS.md` Section 8 and `docs/PHONE_OTP_AUTH_ONLY.md`. Across TAKEOFF, mobile-number OTP successfully verified by the server is the only permitted human login and session-establishment method. No guest page/mode/account, anonymous sign-in, guest token/session, guest fallback or alternate password/email/OAuth/social login is allowed. Android sharing and companion/device pairing must never create or bypass a human user session; customer data and user-owned jobs require a valid OTP-authenticated account session. Service/device credentials are not alternate human login methods. Any violation is P0 / release blocker.
+
 ## Mandatory agent behavior
 
 - Do not turn the app into a generic analytics dashboard or engineering console.
