@@ -1,6 +1,8 @@
 # AI / AGENT START HERE
 
-Before reading implementation details or changing this repository, read **`PRODUCT_CONSTITUTION.md` in full**.
+> **Canonical Constitution:** Read and follow [`TAKEOFF_CONSTITUTION.md`](https://github.com/iranzakerb-ai/takeoff-virality-engine/blob/main/TAKEOFF_CONSTITUTION.md) (sole Single Source of Truth for all TAKEOFF repositories).
+
+Before reading implementation details or changing this repository, read **`TAKEOFF_CONSTITUTION.md` in full**.
 
 That constitution is the product owner's authoritative scope lock. The Android application exists for exactly two primary user jobs:
 
